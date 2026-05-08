@@ -1,0 +1,6 @@
+{
+  "name": "Personal Library Manager",
+  "description": "Мобільний додаток для керування персональною бібліотекою з локальним збереженням, валідацією форм та фільтрацією.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
